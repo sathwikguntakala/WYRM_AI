@@ -1,0 +1,224 @@
+name: wyrm_ai
+
+description: "WYRM AI - Modern AI Assistant"
+
+publish_to: "none"
+
+
+version: 1.0.0+1
+
+
+
+environment:
+
+  sdk: ">=3.7.0 <4.0.0"
+
+
+
+
+
+dependencies:
+
+
+  flutter:
+
+    sdk: flutter
+
+
+
+  # UI
+
+  cupertino_icons: ^1.0.8
+
+  google_fonts: ^6.3.1
+
+  flutter_svg: ^2.2.0
+
+  flutter_animate: ^4.5.2
+
+
+
+
+  # State Management
+
+  flutter_riverpod: ^2.6.1
+
+
+
+
+  # Navigation
+
+  go_router: ^16.0.0
+
+
+
+
+  # AI
+
+  google_generative_ai: ^0.4.7
+
+
+
+
+  # Storage (Memory + Conversations)
+
+  shared_preferences: ^2.5.3
+
+
+
+
+  # Networking
+
+  dio: ^5.9.0
+
+
+
+
+  # Markdown AI Responses
+
+  flutter_markdown: ^0.7.7+1
+
+
+
+
+  # Code Highlighting
+
+  flutter_highlight: ^0.7.0
+
+  highlight: ^0.7.0
+
+
+
+
+  # UUID
+
+  uuid: ^4.5.1
+
+
+
+
+  # Date Formatting
+
+  intl: ^0.20.2
+
+
+
+
+  # File Picker
+
+  file_picker: ^10.3.2
+
+
+
+
+  # Image Picker
+
+  image_picker: ^1.2.0
+
+
+
+
+  # Speech Recognition
+
+  speech_to_text: ^7.2.0
+
+
+
+
+  # Voice Output
+
+  flutter_tts: ^4.2.3
+
+
+
+
+  # Permissions
+
+  permission_handler: ^12.0.1
+
+
+
+
+  # PDF
+
+  syncfusion_flutter_pdf: ^30.2.7
+
+  syncfusion_flutter_pdfviewer: ^30.2.7
+
+  path_provider: ^2.1.5
+
+
+
+
+  # File Paths
+
+  path: ^1.9.1
+
+
+
+
+  # Share
+
+  share_plus: ^11.1.0
+
+
+
+
+  # Browser
+
+  url_launcher: ^6.3.2
+  flutter_native_splash: ^2.4.8
+
+
+
+
+
+
+
+dev_dependencies:
+
+
+  flutter_test:
+
+    sdk: flutter
+
+
+
+  flutter_lints: ^6.0.0
+
+
+
+
+
+
+
+flutter:
+
+
+  uses-material-design: true
+
+
+
+  assets:
+
+
+    - assets/images/
+
+    - assets/icons/
+
+    - assets/animations/
+
+
+    # Splash Screen Configuration
+flutter_native_splash:
+
+  color: "#0B1220"
+
+  image: assets/images/wyrm_logo.png
+
+  android: true
+  ios: true
+
+  android_12:
+    image: assets/images/wyrm_logo.png
+    color: "#0B1220"

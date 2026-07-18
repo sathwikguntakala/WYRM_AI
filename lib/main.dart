@@ -1,0 +1,13 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import 'app/app.dart';
+import 'features/voice/voice_service.dart';
+
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await VoiceService.initialize();
+
+  runApp(const ProviderScope(child: WyrmAIApp()));
+}
